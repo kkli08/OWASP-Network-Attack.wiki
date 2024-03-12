@@ -2,6 +2,35 @@
 ### What is XSS?
 Cross-Site Scripting (also commonly known as XSS) is a vulnerability/flaw that combines …​ # the allowance of HTML/script tags as input that are …​ # rendered into a browser without encoding or sanitization.
 
+### Reflected cross site scripting attacks
+Reflected XSS attacks, also known as non-persistent attacks, occur when a [malicious script is reflected off of a ](https://www.imperva.com/learn/application-security/malware-detection-and-removal/)[web application](https://www.imperva.com/learn/application-security/web-application-and-api-protection-waap/) to the victim’s browser.
+
+The script is activated through a link, which sends a request to a website with a [vulnerability](https://www.imperva.com/learn/application-security/vulnerability-management/) that enables execution of malicious scripts. The vulnerability is typically a result of incoming requests not being sufficiently sanitized, which allows for the manipulation of a web application’s functions and the activation of malicious scripts.
+
+To distribute the malicious link, a perpetrator typically embeds it into an email or third party website (e.g., in a comment section or in social media). The link is embedded inside an anchor text that provokes the user to click on it, which initiates the XSS request to an exploited website, reflecting the attack back to the user.
+
+![image](https://github.com/kkli08/OWASP-Network-Attack/assets/77185597/b947a4b1-9161-453b-b782-6a9e88abb651)
+
+Unlike a stored attack, where the perpetrator must locate a website that allows for permanent injection of malicious scripts, reflected attacks only require that the malicious script be embedded into a link. That being said, in order for the attack to be successful, the user needs to click on the [infected](https://www.imperva.com/learn/application-security/trojans/) link.
+
+As such, there are a number of key differences between reflected and stored XSS attacks, including:
+
+    Reflected attacks are more common.
+    Reflected attacks do not have the same reach as stored XSS attacks.
+    Reflected attacks can be avoided by vigilant users.
+
+With a reflected XSS, the perpetrator plays a “numbers game” by sending the malicious link to as many users as possible, thereby improving his odds of successfully executing the attack.
+
 ### Reference
 [Cycubix Docs -- Cross-Site Scripting (XSS)](https://docs.cycubix.com/application-security-series/web-application-security-essentials/solutions/a7-cross-site-scripting-xss)
+
+[Reflected xss attack](https://www.imperva.com/learn/application-security/reflected-xss-attacks/)
+
+## CSRF - Cross-Site Request Forgery
+Cross-site request forgery (CSRF) is a vulnerability that allows unauthorized commands from a user to the web site
+* Attacker tricks user into visiting a website that contains a link to a site that the user may have visited previously.
+* If the user’s browser contains a valid authentication cookie, the attacker issues an authenticated request on behalf of the user.
+* Has the same origin policy been violated.
+
+
 ## SQL Injection
