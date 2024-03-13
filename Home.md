@@ -26,7 +26,7 @@ With a reflected XSS, the perpetrator plays a “numbers game” by sending the 
 
 [Reflected xss attack](https://www.imperva.com/learn/application-security/reflected-xss-attacks/)
 
-## CSRF - Cross-Site Request Forgery
+## CSRF
 Cross-site request forgery (CSRF) is a vulnerability that allows unauthorized commands from a user to the web site
 * Attacker tricks user into visiting a website that contains a link to a site that the user may have visited previously.
 * If the user’s browser contains a valid authentication cookie, the attacker issues an authenticated request on behalf of the user.
