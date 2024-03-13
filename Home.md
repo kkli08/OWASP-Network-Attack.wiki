@@ -34,3 +34,8 @@ Cross-site request forgery (CSRF) is a vulnerability that allows unauthorized co
 
 
 ## SQL Injection
+
+### Reference
+[SQL-Invoked Routines](http://hsqldb.org/doc/2.0/guide/sqlroutines-chapt.html)
+
+[sqlinjection.net](http://www.sqlinjection.net/)
