@@ -35,7 +35,16 @@ Cross-site request forgery (CSRF) is a vulnerability that allows unauthorized co
 
 ## SQL Injection
 
+### Creating Backdoor & DB worm using SQL injection
+The backdoor that we configure will change the values of some sensitive data in the database each time an Insert operation takes place. So, each time a new book is added to the database our backdoor will set its price to 0, so that people can buy books without paying for them. This would probably get detected reasonably fast in the real world.
+
+
+So we have something called a trigger in a database; this basically means – 'When something that I want to have happen happens, pull the trigger and do something else'. This is really too vague. So let's take a more sensible example. Let's say you're a cop. The moment you see your serial killer, you pull the trigger and a bullet is released. Right? So mapping that back - there is an INSERT(killer) the database trigger(gun trigger) is fired and the action that you have configured(bullet) takes place.
+
+
 ### Reference
 [SQL-Invoked Routines](http://hsqldb.org/doc/2.0/guide/sqlroutines-chapt.html)
 
 [sqlinjection.net](http://www.sqlinjection.net/)
+
+[backdoor using sql injection](https://resources.infosecinstitute.com/topics/hacking/backdoor-sql-injection/)
